@@ -1,4 +1,4 @@
-# JRC Software — Operations Wiki
+# JRC Software — Policies
 
 Central wiki for JRC Software operations documentation, organized by department.
 
