@@ -1,5 +1,3 @@
-# IT
-
 IT department documentation for JRC Software, including the full IT Policy & Compliance suite.
 
 **Document Owner:** Chinthaka Dissanayake, Chief Technology Officer (CTO)
