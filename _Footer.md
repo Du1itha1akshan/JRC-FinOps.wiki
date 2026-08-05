@@ -1,1 +1,1 @@
-Classification: Internal – Confidential | Owner: Binod Rajarathnam, Manager Human Resources
+Classification: Internal – Confidential | Owner: Chinthaka Dissanayake, Chief Technology Officer (CTO)
