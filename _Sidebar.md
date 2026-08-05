@@ -2,7 +2,7 @@
 
 **Departments**
 
-- [IT](Infrastructure)
+- [IT](IT)
 - [HR](HR)
 - [Marketing](Marketing)
 - [Administration](Administration)
