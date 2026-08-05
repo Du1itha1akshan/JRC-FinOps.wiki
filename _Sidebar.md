@@ -2,7 +2,7 @@
 
 **Departments**
 
-- [IT](IT)
+- [IT](Policies-&-Standards)
 - [HR](HR)
 - [Marketing](Marketing)
 - [Administration](Administration)
