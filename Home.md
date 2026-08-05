@@ -6,7 +6,7 @@ Central wiki for JRC Software operations documentation, organized by department.
 
 | Department | Description |
 |---|---|
-| [IT](Software Licenses) | Software-Licenses |
+| [IT](Software-Licenses) | Software-Licenses |
 | [HR](HR) | People processes, onboarding, and HR policies |
 | [Marketing](Marketing) | Brand guidelines and external communications |
 | [Administration](Administration) | Office operations and general admin |
