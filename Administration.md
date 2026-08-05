@@ -1,5 +1,7 @@
-# Administration
+Administration documentation — Organizational administration processes, system administration guidelines, operational procedures, access management, and general administrative practices.
 
-Administration documentation — office operations, facilities, and general admin processes. Content coming soon.
+**Document Owner:** Basura Ranasinghe, Assistant Manager, Administration
+
+
 
 [← Back to Home](Home)
