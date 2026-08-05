@@ -4,8 +4,8 @@ Human Resources documentation — Employee lifecycle processes, HR policies, onb
 
 ## Human Resources Portal
 
-| Policy Link | Description |
-|---|---|
+| Policy Name | Description | Documentation
+|---|---|---|
 | RECRUITMENT POLICY | Guidelines for hiring, selection, and onboarding processes | [Hiring & Selection Process](Hiring-&-Selection-Process) |
 | FIXED TERM CONTRACT POLICY| Recruitment process, interview guidelines, hiring procedures, and recruitment updates | [Fixed term contract policy](Fixed-term-contract-policy) |
 | PROBATION AND CONFIRMATION POLICY | New employee onboarding process, induction, and required documentation | [Employee Onboarding](Employee-Onboarding) |
