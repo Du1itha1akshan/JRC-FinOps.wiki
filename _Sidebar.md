@@ -7,6 +7,7 @@
 - [Marketing](Marketing)
 - [Administration](Administration)
 - [Finance](Finance)
+- [IT]
 
 **IT Policy Suite**
 
