@@ -7,6 +7,7 @@ Human Resources documentation — Employee lifecycle processes, HR policies, onb
 | Policy Name | Description | Documentation
 |---|---|---|
 | Recruitment Policy | Guidelines for hiring, selection, and onboarding processes | [Hiring & Selection Process](Hiring-&-Selection-Process) |
+| Fixed Term Contract Policy | Guidelines for fixed-term employment agreements and renewals | [Fixed Term Employment](Fixed-Term-Employment) |
 
 
 
