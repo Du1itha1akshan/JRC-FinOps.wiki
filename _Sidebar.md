@@ -2,12 +2,12 @@
 
 **Departments**
 
-- [Infrastructure](Infrastructure)
+- [IT](Infrastructure)
 - [HR](HR)
 - [Marketing](Marketing)
 - [Administration](Administration)
 - [Finance](Finance)
-- [IT](IT)
+
 
 **IT Policy Suite**
 
