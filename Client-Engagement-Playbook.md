@@ -16,8 +16,8 @@ The Client Engagement Playbook provides a structured approach for managing clien
 
 ## Engagement Principles
 
-- Understand the client's business before proposing solutions
-- Focus on solving business problems rather than only technical requirements
+- Understand the client's business before proposing solutions (Software Client  & Non-Software Client)
+- Focus on solving business problems rather than only technical requirements (Software Client  & Non-Software Client)
 - Maintain transparency throughout the engagement
 - Document all important decisions and agreements
 - Ensure clear ownership and accountability
