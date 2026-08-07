@@ -1,6 +1,6 @@
 ## Purpose
 
-Client Discovery helps the engagement team understand the client's business, objectives, operational challenges, and expectations before proposing solutions.
+Client Discovery helps the technical team understand the client's business, objectives, operational challenges, and expectations before proposing solutions.
 
 ## Discovery Objectives
 
