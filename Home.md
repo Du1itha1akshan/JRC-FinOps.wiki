@@ -18,6 +18,14 @@ All content here is classified **Internal – Confidential** unless stated other
 
 Product management, discovery, development, and client engagement practices supporting the delivery and evolution of JRC Software products.
 
+## Product Portfolio
+
+## Product Discovery
+
+## Product Development
+
+## Product Governance
+
 ## Client Engagement
 
 | Area | Description |
