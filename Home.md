@@ -1,6 +1,6 @@
 # JRC Software — Policies
 
-Central repository for JRC Software policies, guidelines, procedures, and operational documentation, organized by departments.
+JRC Software policies, guidelines, procedures, and operational documentation, organized by departments.
 
 ## Departments
 
