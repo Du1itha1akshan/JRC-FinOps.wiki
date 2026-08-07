@@ -32,6 +32,5 @@ Product management, discovery, development, and client engagement practices supp
 | [Engagement Templates](Engagement-Templates) | Meeting notes, discovery, requirements, action items, etc. |
 | [Active Client Engagements](Active-Client-Engagements) | Links to individual client engagement documentation |
 
-[← Back to Home](Home)
 
 
