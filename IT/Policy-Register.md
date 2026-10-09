@@ -4,17 +4,17 @@ Index of all IT policy and compliance documents. Keep this in sync whenever a po
 
 | Code | Title | Version | Owner | Effective Date | Next Review | Page |
 |---|---|---|---|---|---|---|
-| POL-ISP-001 | Information Security Policy | 1.0 | CTO | 2026-07-23 | 2027-07-23 | [IT/POL-ISP-001](IT/POL-ISP-001) |
-| POL-AUP-002 | Acceptable Use Policy | 1.0 | CTO | 2026-07-23 | 2027-07-23 | [IT/POL-AUP-002](IT/POL-AUP-002) |
-| POL-ACC-003 | Access Control & Identity Management Policy | 1.0 | CTO | 2026-07-23 | 2027-07-23 | [IT/POL-ACC-003](IT/POL-ACC-003) |
-| POL-DAT-004 | Data Classification, Handling & Privacy Policy | 1.0 | CTO | 2026-07-23 | 2027-07-23 | [IT/POL-DAT-004](IT/POL-DAT-004) |
-| POL-SDL-005 | Secure Software Development Lifecycle Policy | 1.0 | CTO | 2026-07-23 | 2027-07-23 | [IT/POL-SDL-005](IT/POL-SDL-005) |
-| POL-CLD-006 | Cloud & Infrastructure Security Policy | 1.0 | CTO | 2026-07-23 | 2027-07-23 | [IT/POL-CLD-006](IT/POL-CLD-006) |
-| POL-CHG-007 | Change & Vulnerability Management Policy | 1.0 | CTO | 2026-07-23 | 2027-07-23 | [IT/POL-CHG-007](IT/POL-CHG-007) |
-| POL-BCP-008 | Backup, Business Continuity & Disaster Recovery Policy | 1.0 | CTO | 2026-07-23 | 2027-07-23 | [IT/POL-BCP-008](IT/POL-BCP-008) |
-| POL-RWK-009 | Remote Work & Endpoint Security Policy | 1.0 | CTO | 2026-07-23 | 2027-07-23 | [IT/POL-RWK-009](IT/POL-RWK-009) |
-| POL-IRP-010 | Incident Response Plan | 1.0 | CTO | 2026-07-23 | 2027-07-23 | [IT/POL-IRP-010](IT/POL-IRP-010) |
-| POL-VEN-011 | Vendor & Third-Party Risk Management Policy | 1.0 | CTO | 2026-07-23 | 2027-07-23 | [IT/POL-VEN-011](IT/POL-VEN-011) |
-| POL-HRS-012 | HR Security & Security Awareness Policy | 1.0 | CTO | 2026-07-23 | 2027-07-23 | [IT/POL-HRS-012](IT/POL-HRS-012) |
+| POL-ISP-001 | Information Security Policy | 1.0 | CTO | 2026-07-23 | 2027-07-23 | [IT/POL-ISP-001](POL-ISP-001) |
+| POL-AUP-002 | Acceptable Use Policy | 1.0 | CTO | 2026-07-23 | 2027-07-23 | [IT/POL-AUP-002](POL-AUP-002) |
+| POL-ACC-003 | Access Control & Identity Management Policy | 1.0 | CTO | 2026-07-23 | 2027-07-23 | [IT/POL-ACC-003](POL-ACC-003) |
+| POL-DAT-004 | Data Classification, Handling & Privacy Policy | 1.0 | CTO | 2026-07-23 | 2027-07-23 | [IT/POL-DAT-004](POL-DAT-004) |
+| POL-SDL-005 | Secure Software Development Lifecycle Policy | 1.0 | CTO | 2026-07-23 | 2027-07-23 | [IT/POL-SDL-005](POL-SDL-005) |
+| POL-CLD-006 | Cloud & Infrastructure Security Policy | 1.0 | CTO | 2026-07-23 | 2027-07-23 | [IT/POL-CLD-006](POL-CLD-006) |
+| POL-CHG-007 | Change & Vulnerability Management Policy | 1.0 | CTO | 2026-07-23 | 2027-07-23 | [IT/POL-CHG-007](POL-CHG-007) |
+| POL-BCP-008 | Backup, Business Continuity & Disaster Recovery Policy | 1.0 | CTO | 2026-07-23 | 2027-07-23 | [IT/POL-BCP-008](POL-BCP-008) |
+| POL-RWK-009 | Remote Work & Endpoint Security Policy | 1.0 | CTO | 2026-07-23 | 2027-07-23 | [IT/POL-RWK-009](POL-RWK-009) |
+| POL-IRP-010 | Incident Response Plan | 1.0 | CTO | 2026-07-23 | 2027-07-23 | [IT/POL-IRP-010](POL-IRP-010) |
+| POL-VEN-011 | Vendor & Third-Party Risk Management Policy | 1.0 | CTO | 2026-07-23 | 2027-07-23 | [IT/POL-VEN-011](POL-VEN-011) |
+| POL-HRS-012 | HR Security & Security Awareness Policy | 1.0 | CTO | 2026-07-23 | 2027-07-23 | [IT/POL-HRS-012](POL-HRS-012) |
 
-[← Back to IT](IT) · [Home](Home)
+[← Back to IT](Policies-&-Standards) · [Home](Home)

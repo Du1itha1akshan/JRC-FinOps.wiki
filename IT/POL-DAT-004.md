@@ -17,7 +17,7 @@
 | Chief Technology Officer | Chinthaka Dissanayake | |
 | Chief Executive Officer | | |
 
-[← Back to IT](IT) · [Home](Home)
+[← Back to IT](Policies-&-Standards) · [Home](Home)
 
 ---
 ## 1. Purpose
